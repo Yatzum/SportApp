@@ -38,6 +38,7 @@ namespace Sport_App
                     if (data == null || data.DeviceLog == null)
                     {
                         MessageBox.Show("Пустой файл");
+                        //Не продолжать
                     }
 
                     var header = data.DeviceLog.Header;

@@ -115,7 +115,7 @@
             // distanceDataGridViewTextBoxColumn
             // 
             distanceDataGridViewTextBoxColumn.DataPropertyName = "Distance";
-            distanceDataGridViewTextBoxColumn.HeaderText = "Дистанция";
+            distanceDataGridViewTextBoxColumn.HeaderText = "Дистанция, м";
             distanceDataGridViewTextBoxColumn.MinimumWidth = 6;
             distanceDataGridViewTextBoxColumn.Name = "distanceDataGridViewTextBoxColumn";
             distanceDataGridViewTextBoxColumn.Width = 125;
@@ -123,7 +123,7 @@
             // durationDataGridViewTextBoxColumn
             // 
             durationDataGridViewTextBoxColumn.DataPropertyName = "Duration";
-            durationDataGridViewTextBoxColumn.HeaderText = "Продолжительность";
+            durationDataGridViewTextBoxColumn.HeaderText = "Продолжительность, с";
             durationDataGridViewTextBoxColumn.MinimumWidth = 6;
             durationDataGridViewTextBoxColumn.Name = "durationDataGridViewTextBoxColumn";
             durationDataGridViewTextBoxColumn.Width = 125;
@@ -156,9 +156,9 @@
         private ToolStripMenuItem выходToolStripMenuItem;
         private ListBox listBox1;
         private DataGridView dataGridView1;
+        private BindingSource windowDataBindingSource;
         private DataGridViewTextBoxColumn dateTimeDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn distanceDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn durationDataGridViewTextBoxColumn;
-        private BindingSource windowDataBindingSource;
     }
 }
